@@ -1,0 +1,1 @@
+/mnt/G/FPGA/Questa_starter/questa_fse/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 541104 work.tb_cpu16 -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt -id 1-d037459a7a12-6aaeb4f5-cd842-d45d +__betafsm

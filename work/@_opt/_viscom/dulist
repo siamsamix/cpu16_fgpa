@@ -1,0 +1,7 @@
+1 4 imem 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 0 0 41 0
+1 7 control 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 0 0 156 0
+1 7 regfile 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 0 0 60 0
+1 3 alu 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 0 0 63 0
+1 4 dmem 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 131072 0 60 0
+1 5 cpu16 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 0 0 228 0
+1 8 tb_cpu16 4 fast 31 /mnt/G/FPGA/Projects/cpu16/work 0 0 180224 0 227 0

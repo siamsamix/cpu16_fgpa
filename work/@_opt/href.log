@@ -1,0 +1,10 @@
+BEGIN 1:dmem:fast:work
+    mem :  1:tb_cpu16:fast:work
+END 
+BEGIN 1:regfile:fast:work
+    regs :  1:tb_cpu16:fast:work
+END 
+BEGIN 1:cpu16:fast:work
+    instr :  1:tb_cpu16:fast:work
+    pc :  1:tb_cpu16:fast:work
+END 

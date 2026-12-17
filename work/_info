@@ -1,0 +1,191 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/cachy
+T_opt
+!i145 1
+!i144 0
+!s110 1789834486
+Vj4HGkHDZ5V_RGNOCnL[RX3
+04 8 4 work tb_cpu16 fast 0
+=1-d037459a7a12-6aaeb4f5-cd842-d45d
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U7 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2025.2;82
+R1
+valu
+2/mnt/G/FPGA/Projects/cpu16/alu.v
+Z3 !s110 1791465910
+!i10b 1
+!s100 90A0AL^VdeZnkC0N2C_Vc2
+IY2CZaa<@M?LIM]9^<3@=I2
+Z4 d/mnt/G/FPGA/Projects/cpu16
+Z5 w1789812314
+8/mnt/G/FPGA/Projects/cpu16/alu.v
+F/mnt/G/FPGA/Projects/cpu16/alu.v
+!i122 7
+L0 6 23
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z8 !s108 1791465910.000000
+!s107 cpu16_defs.vh|/mnt/G/FPGA/Projects/cpu16/alu.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/alu.v|
+!i113 0
+Z9 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vcontrol
+2/mnt/G/FPGA/Projects/cpu16/control.v
+R3
+!i10b 1
+!s100 X@G?JzBGcclibF8ncYnzX2
+IhW9W@zN68cICCV;MN=V;e1
+R4
+R5
+8/mnt/G/FPGA/Projects/cpu16/control.v
+F/mnt/G/FPGA/Projects/cpu16/control.v
+!i122 8
+L0 6 51
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 cpu16_defs.vh|/mnt/G/FPGA/Projects/cpu16/control.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/control.v|
+!i113 0
+R9
+R2
+vcpu16
+2/mnt/G/FPGA/Projects/cpu16/cpu16.v
+R3
+!i10b 1
+!s100 0;6YHTi_4LNz2KojA:;b_2
+I7>a>?YOSWFDWcWC0iOd`52
+R4
+R5
+8/mnt/G/FPGA/Projects/cpu16/cpu16.v
+F/mnt/G/FPGA/Projects/cpu16/cpu16.v
+!i122 9
+L0 12 108
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 cpu16_defs.vh|/mnt/G/FPGA/Projects/cpu16/cpu16.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/cpu16.v|
+!i113 0
+R9
+R2
+vdmem
+2/mnt/G/FPGA/Projects/cpu16/dmem.v
+R3
+!i10b 1
+!s100 @W;kKaQX9Og_@Rm2cG9QI3
+IY[EhP2905<g:G]E:ee2k30
+R4
+R5
+8/mnt/G/FPGA/Projects/cpu16/dmem.v
+F/mnt/G/FPGA/Projects/cpu16/dmem.v
+!i122 10
+L0 4 22
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 /mnt/G/FPGA/Projects/cpu16/dmem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/dmem.v|
+!i113 0
+R9
+R2
+vimem
+2/mnt/G/FPGA/Projects/cpu16/imem.v
+R3
+!i10b 1
+!s100 j`dQhb_:<d:F21ice1CA22
+I`mVdMXMz3HHJOC8k<k8BX0
+R4
+R5
+8/mnt/G/FPGA/Projects/cpu16/imem.v
+F/mnt/G/FPGA/Projects/cpu16/imem.v
+!i122 11
+L0 4 17
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 /mnt/G/FPGA/Projects/cpu16/imem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/imem.v|
+!i113 0
+R9
+R2
+vregfile
+2/mnt/G/FPGA/Projects/cpu16/regfile.v
+R3
+!i10b 1
+!s100 >N;zWa@[`2MzcQDYX:2PQ2
+I:D@cOno:njSa36:@ZYVA82
+R4
+R5
+8/mnt/G/FPGA/Projects/cpu16/regfile.v
+F/mnt/G/FPGA/Projects/cpu16/regfile.v
+!i122 12
+L0 5 25
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 /mnt/G/FPGA/Projects/cpu16/regfile.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/regfile.v|
+!i113 0
+R9
+R2
+vtb_cpu16
+2/mnt/G/FPGA/Projects/cpu16/tb_cpu16.v
+!s110 1791465911
+!i10b 1
+!s100 l4BX4kKYb7izBW]a9UgQK1
+IIPmz0GVeNWC_;FY<kUP>z2
+R4
+w1789812356
+8/mnt/G/FPGA/Projects/cpu16/tb_cpu16.v
+F/mnt/G/FPGA/Projects/cpu16/tb_cpu16.v
+!i122 13
+L0 7 103
+R6
+R7
+r1
+!s85 0
+31
+!s108 1791465911.000000
+!s107 /mnt/G/FPGA/Projects/cpu16/tb_cpu16.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/mnt/G/FPGA/Projects/cpu16/tb_cpu16.v|
+!i113 0
+R9
+R2

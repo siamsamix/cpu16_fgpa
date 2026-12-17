@@ -1,0 +1,57 @@
+/mnt/G/FPGA/Projects/cpu16/control.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/control.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module control
+
+Top level modules:
+	control
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/regfile.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/regfile.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module regfile
+
+Top level modules:
+	regfile
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/alu.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/alu.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/dmem.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/dmem.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module dmem
+
+Top level modules:
+	dmem
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/cpu16.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/cpu16.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module cpu16
+
+Top level modules:
+	cpu16
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/tb_cpu16.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/tb_cpu16.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module tb_cpu16
+
+Top level modules:
+	tb_cpu16
+
+} {} {}} /mnt/G/FPGA/Projects/cpu16/imem.v {1 {vlog -work work -vopt -stats=none /mnt/G/FPGA/Projects/cpu16/imem.v
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+** Note: (vlog-220) '/mnt/G/FPGA/Projects/cpu16/cpu16.mpf' is used as the ini file.
+-- Compiling module imem
+
+Top level modules:
+	imem
+
+} {} {}}
